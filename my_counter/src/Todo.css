@@ -1,0 +1,60 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.todo-container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(250, 240, 240, 0.1);
+  width: 300px;
+}
+
+input{
+  padding: 10px;
+  font-size: 16px;
+  width: 200px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+input:focus{
+  outline: none;
+  border-color: #007BFF;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+button{
+  text-align: center;
+  margin-top: 10px;
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+ul{
+  list-style-type: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li{
+  margin: 10px 0;
+}
+
+li button{
+  margin-left: 10px;
+  padding: 5px 10px;
+  font-size: 14px;
+  cursor: pointer;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
